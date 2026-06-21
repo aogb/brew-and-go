@@ -1,0 +1,174 @@
+@import "tailwindcss";
+
+:root {
+  /* ---- Color: cream (background family) ---- */
+  --color-cream-50: #fffbf5;
+  --color-cream-100: #fbf1e4;
+  --color-cream-200: #f5e6d5;
+  --color-cream-300: #ead5bc;
+  --color-cream-400: #d9bb99;
+
+  /* ---- Color: espresso (ink family) ---- */
+  --color-espresso-100: #e7d9cc;
+  --color-espresso-300: #9c7459;
+  --color-espresso-500: #6b4530;
+  --color-espresso-700: #4a2e1f;
+  --color-espresso-900: #2b1a12;
+
+  /* ---- Color: terracotta (primary action) ---- */
+  --color-terracotta-100: #f6dcc9;
+  --color-terracotta-400: #e08259;
+  --color-terracotta-600: #c85a30;
+  --color-terracotta-700: #a8441f;
+
+  /* ---- Color: category accents (badges/tags only) ---- */
+  --color-olive-100: #ede7c9;
+  --color-olive-600: #7c7233;
+  --color-teal-100: #d7e9e3;
+  --color-teal-600: #2f6e5e;
+  --color-rose-100: #f5dae1;
+  --color-rose-600: #c2536b;
+
+  /* ---- Semantic aliases ---- */
+  --background: var(--color-cream-200);
+  --foreground: var(--color-espresso-900);
+  --surface: var(--color-cream-50);
+  --border: var(--color-cream-400);
+  --accent: var(--color-terracotta-600);
+  --accent-hover: var(--color-terracotta-700);
+
+  /* ---- Radius ---- */
+  --radius-sm: 0.5rem;
+  --radius-md: 1rem;
+  --radius-pill: 999px;
+  --radius-stamp: 50%;
+
+  /* ---- Shadow (warm-tinted, never pure black) ---- */
+  --shadow-soft: 0 4px 16px rgba(43, 26, 18, 0.08);
+  --shadow-lift: 0 8px 24px rgba(43, 26, 18, 0.14);
+  --shadow-stamp: 0 2px 0 rgba(43, 26, 18, 0.18);
+
+  /* ---- Motion ---- */
+  --duration-fast: 150ms;
+  --duration-base: 250ms;
+  --duration-slow: 400ms;
+  --ease-out-brand: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@theme inline {
+  /* Colors exposed as Tailwind utilities: bg-cream-200, text-espresso-900, etc. */
+  --color-cream-50: var(--color-cream-50);
+  --color-cream-100: var(--color-cream-100);
+  --color-cream-200: var(--color-cream-200);
+  --color-cream-300: var(--color-cream-300);
+  --color-cream-400: var(--color-cream-400);
+  --color-espresso-100: var(--color-espresso-100);
+  --color-espresso-300: var(--color-espresso-300);
+  --color-espresso-500: var(--color-espresso-500);
+  --color-espresso-700: var(--color-espresso-700);
+  --color-espresso-900: var(--color-espresso-900);
+  --color-terracotta-100: var(--color-terracotta-100);
+  --color-terracotta-400: var(--color-terracotta-400);
+  --color-terracotta-600: var(--color-terracotta-600);
+  --color-terracotta-700: var(--color-terracotta-700);
+  --color-olive-100: var(--color-olive-100);
+  --color-olive-600: var(--color-olive-600);
+  --color-teal-100: var(--color-teal-100);
+  --color-teal-600: var(--color-teal-600);
+  --color-rose-100: var(--color-rose-100);
+  --color-rose-600: var(--color-rose-600);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-border: var(--border);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+
+  /* Fonts, wired up via next/font/google in app/layout.tsx */
+  --font-display: var(--font-fraunces);
+  --font-sans: var(--font-inter);
+  --font-mono-ticket: var(--font-plex-mono);
+
+  /* Radius */
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-pill: var(--radius-pill);
+  --radius-stamp: var(--radius-stamp);
+
+  /* Shadow */
+  --shadow-soft: var(--shadow-soft);
+  --shadow-lift: var(--shadow-lift);
+  --shadow-stamp: var(--shadow-stamp);
+
+  /* Motion */
+  --ease-out-brand: var(--ease-out-brand);
+}
+
+/* No dark-mode media query: Brew & Go is a single warm daytime palette by
+   design — a counter, not a dashboard. */
+
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+}
+
+/* ---------------------------------------------------------------------- */
+/* Signature pattern: the ticket edge (see docs/design/style-guide.md §6) */
+/* ---------------------------------------------------------------------- */
+
+/* Perforated top edge on menu/order/event cards. The dots are painted in
+   --color-background so they read as punched-through holes against the
+   page, not as decoration sitting on top of the card. */
+.ticket {
+  position: relative;
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-soft);
+  transition:
+    transform var(--duration-base) var(--ease-out-brand),
+    box-shadow var(--duration-base) var(--ease-out-brand);
+}
+
+.ticket::before {
+  content: "";
+  position: absolute;
+  top: -1px;
+  left: 0;
+  right: 0;
+  height: 12px;
+  background-image: radial-gradient(
+    circle at 6px 6px,
+    var(--color-background) 5px,
+    transparent 5.5px
+  );
+  background-size: 16px 12px;
+  background-repeat: repeat-x;
+  border-radius: var(--radius-md) var(--radius-md) 0 0;
+}
+
+.ticket:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lift);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ticket {
+    transition: none;
+  }
+  .ticket:hover {
+    transform: none;
+  }
+}
+
+/* Dashed "tear here" divider, e.g. under the hero CTA. */
+.perf-divider {
+  border: none;
+  border-top: 2px dashed var(--color-cream-400);
+}
+
+/* Reservation dialog backdrop: espresso-tinted, never pure black. */
+dialog::backdrop {
+  background: rgba(43, 26, 18, 0.4);
+}

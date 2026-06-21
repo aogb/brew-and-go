@@ -1,0 +1,33 @@
+category,name,description,price,badge,image
+Espresso Drinks,Espresso,"Double shot, pulled fresh for every order.",3.00,,/images/menu/espresso.webp
+Espresso Drinks,Macchiato,"A shot of espresso ""stained"" with a dollop of foamed milk.",3.50,,/images/menu/macchiato-cortado.webp
+Espresso Drinks,Cortado,"Espresso cut with a small amount of warm milk, Spanish-style.",4.25,,/images/menu/macchiato-cortado.webp
+Espresso Drinks,Americano,"Espresso lengthened with hot water for a clean, bold cup.",3.75,,/images/menu/americano.webp
+Espresso Drinks,Cappuccino,"Equal parts espresso, steamed milk, and microfoam.",4.50,Popular,/images/menu/cappuccino.webp
+Espresso Drinks,Latte,"Espresso with steamed milk and a thin layer of foam.",4.75,Popular,/images/menu/latte.webp
+Espresso Drinks,Flat White,"Double espresso under a thin layer of velvety steamed milk.",4.95,,/images/menu/latte.webp
+Espresso Drinks,Vanilla Latte,"Our espresso latte sweetened with real vanilla bean syrup.",5.25,House favorite,/images/menu/latte.webp
+Espresso Drinks,Mocha,"Espresso, steamed milk, and house-made dark chocolate.",5.25,,/images/menu/mocha.webp
+Cold Drinks,Iced Americano,"Espresso and cold water over ice, crisp and bright.",4.00,,/images/menu/iced-americano.webp
+Cold Drinks,Cold Brew,"Slow-steeped 18 hours for a smooth, low-acid finish.",4.25,House favorite,/images/menu/cold-brew.webp
+Cold Drinks,Iced Latte,"Espresso and cold milk over ice.",4.95,Popular,/images/menu/iced-latte.webp
+Cold Drinks,Iced Mocha,"Espresso, cold milk, and dark chocolate over ice.",5.25,,/images/menu/iced-mocha.webp
+Cold Drinks,Nitro Cold Brew,"Cold brew infused with nitrogen for a creamy, cascading pour.",5.25,Popular,/images/menu/nitro-cold-brew.webp
+Cold Drinks,Iced Matcha Latte,"Ceremonial-grade matcha shaken with cold milk over ice.",5.50,,/images/menu/matcha.webp
+Cold Drinks,Coffee Lemonade,"Cold brew and fresh lemonade, shaken hard, served over ice.",4.75,,/images/menu/fruit-refresher.webp
+Cold Drinks,Strawberry Acai Refresher,"Acai, strawberry, and lemonade over ice, no coffee.",4.95,,/images/menu/fruit-refresher.webp
+Pastries,Chocolate Chip Cookie,"Thick and chewy, baked in small batches.",3.25,,/images/menu/cookie.webp
+Pastries,Butter Croissant,"Laminated 24 hours, baked fresh each morning.",3.75,House favorite,/images/menu/croissant.webp
+Pastries,Banana Bread,"Moist banana bread with toasted walnuts.",3.75,,/images/menu/banana-bread.webp
+Pastries,Blueberry Muffin,"Loaded with wild blueberries and a crumb topping.",3.95,,/images/menu/muffin.webp
+Pastries,Lemon Pound Cake,"Dense pound cake glazed with fresh lemon icing.",3.95,,/images/menu/pound-cake.webp
+Pastries,Cinnamon Roll,"Soft-baked roll swirled with cinnamon and topped with cream cheese icing.",4.25,Popular,/images/menu/cinnamon-roll.webp
+Pastries,Pain au Chocolat,"Buttery pastry folded around two batons of dark chocolate.",4.25,,/images/menu/pain-au-chocolat.webp
+Pastries,Almond Croissant,"Day-old croissant twice-baked with almond cream and sliced almonds.",4.50,Popular,/images/menu/almond-croissant.webp
+Sandwiches,Egg and Cheddar Breakfast Sandwich,"Scrambled egg and aged cheddar on a toasted English muffin.",6.75,House favorite,/images/menu/egg-cheddar.webp
+Sandwiches,Ham and Swiss Croissant,"Black forest ham and Swiss cheese on a warm butter croissant.",7.50,,/images/menu/ham-swiss-croissant.webp
+Sandwiches,Veggie Hummus Wrap,"Hummus, roasted vegetables, and spinach in a spinach wrap.",7.25,,/images/menu/hummus-wrap.webp
+Sandwiches,Caprese Sandwich,"Fresh mozzarella, tomato, and basil with balsamic glaze on focaccia.",7.75,,/images/menu/caprese.webp
+Sandwiches,Turkey Pesto Panini,"Roast turkey, provolone, and basil pesto pressed on ciabatta.",8.25,Popular,/images/menu/turkey-pesto-panini.webp
+Sandwiches,Avocado Toast,"Smashed avocado, chili flake, and lemon on grilled sourdough.",7.95,Popular,/images/menu/avocado-toast.webp
+Sandwiches,BLT,"Applewood bacon, lettuce, and tomato with garlic aioli on sourdough.",7.95,,/images/menu/blt.webp
